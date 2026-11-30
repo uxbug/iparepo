@@ -17,6 +17,38 @@
           "size": 49971723
         }
       ]
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug.enableJIT",
+      "developerName": "StikDebug",
+      "localizedDescription": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice",
+      "iconURL": "https://raw.githubusercontent.com/StikDebug/StikDebug/refs/heads/main/assets/StikDebug.png",
+      "versions": [
+        {
+          "version": "3.2.2",
+          "date": "2026-11-08T22:05:57Z",
+          "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
+          "downloadURL": "https://github.com/uxbug/iparepo/releases/download/mirror/StikDebug_3.2.2.ipa",
+          "size": 16924687
+        }
+      ]
+    },
+    {
+      "name": "Regitela",
+      "bundleIdentifier": "group.com.ichitaso.regitela",
+      "developerName": "ichitaso",
+      "localizedDescription": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape",
+      "iconURL": "https://raw.githubusercontent.com/ichitaso/Regitela/refs/heads/main/Regitela/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-11-22T13:13:43Z",
+          "localizedDescription": "## What's New\r\n\r\n### Fixes\r\n- **Jailbroken devices (rootless and roothide .deb)**: Charge Limit, Always On Display, Tap to Wake and Region could fail with \"MobileGestalt-original.plist does not exist\" when the Documents folder was missing. Regitela now creates it before saving its backup of the MobileGestalt cache (#8).\r\n\r\n> [!NOTE]\r\n> Tested: the roothide .deb on iPhone 11 Pro (iOS 26.0.1) with the Documents folder removed.",
+          "downloadURL": "https://github.com/uxbug/iparepo/releases/download/mirror/Regitela_1.0.7.ipa",
+          "size": 3785530
+        }
+      ]
     }
   ],
   "news": []
