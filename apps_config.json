@@ -1,0 +1,14 @@
+{
+  "sourceName": "iparepo",
+  "sourceIdentifier": "com.uxbug.sidestore.source",
+  "apps": [
+    {
+      "repo": "mengangs/ipadn",
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn.source",
+      "developerName": "mengangs",
+      "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
+      "localizedDescription": "Search, download and install the apps you own"
+    }
+  ]
+}
