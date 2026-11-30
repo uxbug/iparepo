@@ -9,6 +9,30 @@
       "developerName": "mengangs",
       "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
       "localizedDescription": "Search, download and install the apps you own"
+    },
+    {
+      "repo": "Reukix/Reloc",
+      "name": "Reloc",
+      "bundleIdentifier": "dev.reloc.ios",
+      "developerName": "Reukix",
+      "iconURL": "https://raw.githubusercontent.com/Reukix/Reloc/refs/heads/main/docs/icon.png",
+      "localizedDescription": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
+    },
+    {
+      "repo": "StikDebug/StikDebug",
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug.enableJIT",
+      "developerName": "StikDebug",
+      "iconURL": "https://raw.githubusercontent.com/StikDebug/StikDebug/refs/heads/main/assets/StikDebug.png",
+      "localizedDescription": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice"
+    },
+    {
+      "repo": "ichitaso/Regitela",
+      "name": "Regitela",
+      "bundleIdentifier": "group.com.ichitaso.regitela",
+      "developerName": "ichitaso",
+      "iconURL": "https://raw.githubusercontent.com/ichitaso/Regitela/refs/heads/main/Regitela/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "localizedDescription": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape"
     }
   ]
 }
