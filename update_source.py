@@ -33,7 +33,7 @@ def ensure_mirror_release():
     if check.returncode != 0:
         print(f"未找到 {RELEASE_TAG} Release，正在创建...")
         subprocess.run(
-            ["gh", "release", "create", RELEASE_TAG, "--title", "IPA 镜像库", "--notes", "自动转存的 IPA 文件，防止上游删库"],
+            ["gh", "release", "create", RELEASE_TAG, "--title", "IPA 镜像库", "--notes", "自动转存的 IPA 文件，防止上游失踪"],
             check=True
         )
         return set()
