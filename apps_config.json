@@ -33,6 +33,14 @@
       "developerName": "ichitaso",
       "iconURL": "https://raw.githubusercontent.com/ichitaso/Regitela/refs/heads/main/Regitela/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "localizedDescription": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape"
+    },
+    {
+      "repo": "imxieyi/Kernarium",
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.kernarium.source",
+      "developerName": "imxieyi",
+      "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
+      "localizedDescription": "Apps built on the Kernarium runtime, which runs a real Linux kernel natively on iPhone and iPad"
     }
   ]
 }
