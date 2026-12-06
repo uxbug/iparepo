@@ -42,11 +42,11 @@
       "iconURL": "https://raw.githubusercontent.com/ichitaso/Regitela/refs/heads/main/Regitela/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "versions": [
         {
-          "version": "1.0.7",
-          "date": "2026-11-22T13:13:43Z",
-          "localizedDescription": "## What's New\r\n\r\n### Fixes\r\n- **Jailbroken devices (rootless and roothide .deb)**: Charge Limit, Always On Display, Tap to Wake and Region could fail with \"MobileGestalt-original.plist does not exist\" when the Documents folder was missing. Regitela now creates it before saving its backup of the MobileGestalt cache (#8).\r\n\r\n> [!NOTE]\r\n> Tested: the roothide .deb on iPhone 11 Pro (iOS 26.0.1) with the Documents folder removed.",
-          "downloadURL": "https://github.com/uxbug/iparepo/releases/download/mirror/Regitela_1.0.7.ipa",
-          "size": 3785530
+          "version": "1.0.9",
+          "date": "2026-12-06T20:19:06Z",
+          "localizedDescription": "## What's New\r\n\r\n- **Restore**: shows a warning when the backup has keychain data, which isn't restored. Some apps may ask you to log in again.\r\n- If an app doesn't look right after restoring over it, delete and reinstall the app, then restore again.\r\n\r\n## Installation\r\n\r\nInstall the IPA with [iLoader](https://github.com/nab138/iloader) or [AltStore Classic](https://altstore.io). Impactor is no longer developed. Sideloadly still doesn't work, because it removes the App Group.",
+          "downloadURL": "https://github.com/uxbug/iparepo/releases/download/mirror/Regitela_1.0.9.ipa",
+          "size": 3863425
         }
       ]
     },
