@@ -41,6 +41,14 @@
       "developerName": "imxieyi",
       "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
       "localizedDescription": "Apps built on the Kernarium runtime, which runs a real Linux kernel natively on iPhone and iPad"
+    },
+    {
+      "repo": "kolbicz/WQFiles",
+      "name": "WQFiles",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27"
     }
   ]
 }
