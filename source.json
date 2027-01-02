@@ -42,11 +42,11 @@
       "iconURL": "https://raw.githubusercontent.com/ichitaso/Regitela/refs/heads/main/Regitela/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "versions": [
         {
-          "version": "1.2.0",
-          "date": "2026-12-30T01:15:35Z",
-          "localizedDescription": "- **Supervised Mode without the Unlock**: now works on iOS 17 - 27.4 beta 1 v2 (24D5036l) without the kernel Unlock, through the hotd0g sandbox escape\r\n- **iOS 27.3 - 27.4 beta 1**: Region, Charge Limit, Always On Display and Tap to Wake work again without worse_query. The System container browse, Restore and Advanced still need worse_query (iOS 27.0 - 27.3 beta 1)\r\n- **Call Recording Tone**: now also on iOS 27.4 beta 1\r\n- Only the tweaks and browse folders your device can use are shown. Without the Unlock, iOS 17 and 18 get Supervised Mode and the Media and Containers browse; iOS 26 adds Library and Call Recording Tone\r\n- How to Use and the README are updated for the new support range\r\n\r\nInstall the IPA with iLoader or AltStore Classic.",
-          "downloadURL": "https://github.com/uxbug/iparepo/releases/download/mirror/Regitela_1.2.0.ipa",
-          "size": 4153776
+          "version": "1.2.1",
+          "date": "2027-01-02T07:32:16Z",
+          "localizedDescription": "- **iOS 27.3 and later**: Region, Charge Limit, Always On Display and Tap to Wake are more reliable and no longer freeze the app while they work\n- **Containers**: most Data/Application containers now show their bundle ID and app name instead of only the UUID\n\nInstall the IPA with iLoader or AltStore Classic.\n",
+          "downloadURL": "https://github.com/uxbug/iparepo/releases/download/mirror/Regitela_1.2.1.ipa",
+          "size": 4160966
         }
       ]
     },
